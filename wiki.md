@@ -1,5 +1,6 @@
 Welcome to the Ex3-OOP wiki!
 
+![graph](file:///C:/Users/yosef/Desktop/Figure_2.png)
 
 n this wiki I run my code on my computer on Python ,Java , and Networkx and compare with them how much time it take to do the 3 algorithm function:
 My computer :lenovo i7-8550u ,8GB RAM
@@ -7,9 +8,10 @@ My computer :lenovo i7-8550u ,8GB RAM
 ## Shortest_path
  
 
+*****__**
 
 | Json Graph	        | Python     |  Networkx |    Java   |
-| - - - - - - - - - - - | - - - - - -| - - - - - |- - - - - -|
+|_______________________|____________|___________|___________|
 | G_10_80_1.json	|  0.0	     |    0.0	 |     0.0   |
 | - - - - - - - - - - - | - - - - - -| - - - - - |- - - - - -|
 | G_100_800_1.json      |  0.0	     |    0.0	 |     0.0   | 
